@@ -1,0 +1,175 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="HomePage, EcoPedal Deliveriies">
+<meta name="author" content="Tlangelani Shilaluke">
+<meta name="keywords" content="HTML, CSS, JavaScript">
+<title>About Us</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="Stylesheet" href="CSS/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+</head>
+
+<body>
+<header>
+<div class="logo">
+<img src="images/logo.jpg" alt="EcoPedal Deliveries Logo">
+</div>
+<nav>
+<div>
+<h1><i>EcoPedal Deliveries</i></h1>
+</div>
+</nav>
+<nav>
+<input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="hamburger">☰</label>
+<ul class="nav-menu">
+<li ><a href="Home.html">HomePage</a></li>
+<li><a href="About.html">About Us</a></li>
+<li><a href="Product and.html">Products And Services</a></li>
+<li><a href="contact us.html">Contact Us</a></li>
+<li><a href="blog,news.html">Blog/News</a></li>
+<li><a href="please order.html">Please Order Here</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+  
+<section>
+<h2>Who We Are</h2>
+<p>EcoPedal Deliveries is a passionate, community-driven delivery service founded to provide fast, affordable, and environmentally sustainable deliveries across townships and urban areas. We use bicycles instead of motor vehicles to reduce emissions, improve traffic flow, and create jobs within local communities.</p>
+</section>
+<br>
+<section>
+<h2>Our Mission</h2>
+<p>Our mission is to deliver goods in the most eco-friendly way possible, while supporting local economies and encouraging sustainable transport alternatives. We aim to make a positive environmental and social impact with every delivery we make.</p>
+</section>
+<br>
+<section>
+<h2>Our Vision</h2>
+<p>We envision a cleaner, greener future where bicycles are at the heart of last-mile delivery systems in townships and cities across the country.</p>
+</section>
+<br>
+<section>
+<h2>Our Values</h2>
+<ul>
+<li><strong>Sustainability</strong> – Reducing our carbon footprint through pedal-powered transport.</li>
+<li><strong>Community Empowerment</strong> – Creating job opportunities and investing in township development.</li>
+<li><strong>Reliability</strong> – Ensuring every package arrives quickly and safely.</li>
+<li><strong>Innovation</strong> – Constantly improving our services and delivery methods.</li>
+</ul>
+</section>
+<br>
+<section>
+<h2>Meet the Team</h2>
+<p>Our team includes experienced cyclists, logistics professionals, and passionate community members who believe in the power of green delivery. Every rider is trained to handle deliveries with care and commitment.</p>
+</section>
+<br>
+<section>
+<h3>Our Core Team</h3>
+<ul>
+<ul id="dynamic-team"></ul>
+</ul>
+</section>  
+<br>
+<br>
+<section>
+<h3>Our Head Delivery Cyclists From Each Township</h3>
+<ul>
+<li><strong>K.Naidoo –</strong> Head Delivery Cyclist (Pimville)</li>
+<li><strong>N.Shibambu –</strong> Head Delivery Cyclist (Medolendz)</li>
+<li><strong>A.Rambau –</strong> Head Delivery Cyclist (Protea Glen)</li>
+<li><strong>M.Pathule –</strong> Head Delivery Cyclist (Naledi)</li>
+<li><strong>L.Zwane –</strong> Head Delivery Cyclist (Dobsonville)</li>
+</ul>
+</section>
+<br>
+<section>
+<h3>Gallery</h3>
+<p>Hover over an image to see a caption, click to view fullscreen slideshow.</p>
+
+<!-- Gallery -->
+<div class="gallery">
+<div class="gallery-item" onclick="openLightbox(0)">
+<img src="images/Picture2.jpg" alt="">
+<div class="caption">Our Core Team</div>
+</div>
+
+<div class="gallery-item" onclick="openLightbox(1)">
+<img src="images/Picture1.jpg" alt="">
+<div class="caption">Head Of Department</div>
+</div>
+
+<div class="gallery-item" onclick="openLightbox(2)">
+<img src="images/Picture3.jpg" alt="">
+<div class="caption">Cyclist</div>
+</div>
+
+<div class="gallery-item" onclick="openLightbox(3)">
+<img src="images/Picture4.jpg" alt="">
+<div class="caption">Founder</div>
+</div>
+</div>
+</section>
+<br>
+<h2>About Our Company (Accordion)</h2>
+<div id="accordion">
+<h3>Who We Are</h3>
+  <div><p>We are EcoPedal Deliveries, a cycling-based delivery company.</p></div>
+
+<h3>Our Mission</h3>
+<div><p>To deliver goods in an eco-friendly and fast way.</p></div>
+
+<h3>Our Team</h3>
+<div><p>We have a strong cyclist team delivering across the city.</p></div>
+<h2>More Information (Tabs)</h2>
+<div id="tabs">
+<ul>
+<li><a href="#tabs-1">History</a></li>
+<li><a href="#tabs-2">Services</a></li>
+<li><a href="#tabs-3">Locations</a></li>
+</ul>
+
+<div id="tabs-1">
+<p>EcoPedal Deliveries was founded in 2023 with a mission for clean mobility.</p>
+</div>
+
+<div id="tabs-2">
+<p>We deliver parcels, food, and documents using bicycles.</p>
+</div>
+
+<div id="tabs-3">
+<p>We operate in Soweto, Protea Glen, and surrounding areas.</p>
+</div>
+</div>
+
+</div>
+<div id="infoModal" title="Important Notice">
+<p>Welcome to EcoPedal Deliveries! Explore our gallery and learn more about us.</p>
+</div>
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+  <span class="close" onclick="closeLightbox()">&times;</span>
+  <img id="lightbox-img" class="lightbox-img">
+  <div id="lightbox-caption" class="lightbox-caption"></div>
+  <span class="prev" onclick="changeSlide(-1)">&#10094;</span>
+  <span class="next" onclick="changeSlide(1)">&#10095;</span>
+</div>
+</main>  
+  
+
+<footer>
+<p>&copy; ST10479220</p>
+<p><b>Tel: 0722458728</b></p>
+<p><b>Whatsapp: 0638065054</b></p>
+<p><b>Email: ST10479220@rcconnect.edu.za</b></p>
+<p id="datetime"></p>
+<script src="Java Script/Two.js"></script>
+</footer>
+<script src="Java Script/One.js"></script>
+</body>
+</html>
